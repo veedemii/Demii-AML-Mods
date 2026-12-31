@@ -1,16 +1,16 @@
-# Demii AML Mods
+# Demii AML Mods — FIFA 16 Mobile
 
-A collection of compiled Android Mod Loader (AML) mods published by Demii for supported Android game builds.
+A collection of compiled **Android Mod Loader (AML) mods for FIFA 16 Mobile**, published by Demii for the FIFA X16 project.
 
-This repository is intended for **compiled mod releases and user-facing documentation**. Mod source code is not distributed here.
+This repository distributes compiled mod files and user-facing documentation only. Mod source code is not included.
 
 ## Downloads
 
-The submitted archive has been inspected and contains 11 compiled ELF32 ARM shared libraries. Binary release assets still need to be attached to a GitHub Release; the files are not yet downloadable from this repository.
+The **v1.0.0 release** contains one archive, `mods.zip`, with all 11 compiled mods listed below. Download the archive from the Releases section and extract it to access the individual `.so` files.
 
-**Releases:** https://github.com/veedemii/Demii-AML-Mods/releases
+**Download releases:** https://github.com/veedemii/Demii-AML-Mods/releases
 
-## Mod catalogue
+## Included mods
 
 | Mod | Compiled file | Category |
 | --- | --- | --- |
@@ -28,14 +28,15 @@ The submitted archive has been inspected and contains 11 compiled ELF32 ARM shar
 
 ## Compatibility and installation
 
-- Check each release's notes before installing.
-- Use only files marked for your game version and device architecture.
-- Back up existing mod/configuration files before replacing them.
-- Do not assume that mods are compatible with every AML or game version; compatibility will be stated per release.
+- These mods are intended for the **FIFA 16 Mobile / FIFA X16** project.
+- The archive contains ARM32 (ELF32 ARM) shared libraries.
+- Check the individual mod requirements and release notes before installation.
+- Back up existing mod and configuration files before replacing them.
+- Do not assume compatibility with other games, platforms, architectures, or AML builds.
 
 ## Special credit — Android Mod Loader
 
-**Android Mod Loader (AML) is the work of its original creator, RusJJ. This project depends on and builds upon AML, and gives full credit to its creator and project.**
+**Prominent credit and thanks to RusJJ, the original creator of Android Mod Loader (AML).** This collection depends on and builds upon the AML project.
 
 - Creator: https://github.com/RusJJ
 - Android Mod Loader project: https://github.com/RusJJ/AndroidModLoader
