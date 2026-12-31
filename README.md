@@ -6,17 +6,25 @@ This repository is intended for **compiled mod releases and user-facing document
 
 ## Downloads
 
-Compiled mod packages will be published through the repository's **Releases** section. Each release should include its mod files, version, supported game/build information, installation notes, and any known limitations.
+The submitted archive has been inspected and contains 11 compiled ELF32 ARM shared libraries. Binary release assets still need to be attached to a GitHub Release; the files are not yet downloadable from this repository.
 
 **Releases:** https://github.com/veedemii/Demii-AML-Mods/releases
 
 ## Mod catalogue
 
-The catalogue will be expanded as each compiled mod is verified and published.
-
-| Mod | Category | Description | Status |
-| --- | --- | --- | --- |
-| Catalogue entries pending | — | Individual mod details will be added with verified releases. | Pending |
+| Mod | Compiled file | Category |
+| --- | --- | --- |
+| DBOverride | `libDBOverride.so` | Database |
+| LuaBridge | `libLuaBridge.so` | Development / Integration |
+| DB Player Studio | `libdbPlayerStudio.so` | Database / Player Editing |
+| DB Settings | `libdbSettings.so` | Database / Settings |
+| DB Team Studio | `libdbTeamStudio.so` | Database / Team Editing |
+| Virtual Gamepad | `libgamepad.so` | Controls |
+| Recorder | `librecorder.so` | Tools / Recording |
+| User Music | `libuserMusic.so` | Audio |
+| X16 Demii XUI | `libx16DemiiXui.so` | Interface |
+| X16 Srv | `libx16Srv.so` | Core / Services |
+| X16 Pro Mode | `libx16proMode.so` | Gameplay |
 
 ## Compatibility and installation
 
@@ -38,7 +46,3 @@ Please support the original AML project and respect its licensing and attributio
 
 **Demii**  
 Repository: https://github.com/veedemii/Demii-AML-Mods
-
----
-
-*Only verified compiled releases will be listed here. Details will be updated as additional mods are published.*
