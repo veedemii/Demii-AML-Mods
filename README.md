@@ -2,39 +2,37 @@
 
 A collection of compiled **Android Mod Loader (AML) mods and FIFA X16 Mobile project data**, published by Demii for the FIFA 16 Mobile / FIFA X16 project.
 
-This repository provides the FIFA X16 AML Android application, its 11 compiled mod libraries, the complete project data package, and release documentation.
+This repository brings together the FIFA X16 AML Android application, its 11 compiled mod libraries, the complete project data package, and release documentation.
 
-## Downloads
+## Downloads — FIFA X16 Mobile (AML)
 
-The complete release is organised into two GitHub releases.
+**Use the main release page as the starting point for the FIFA X16 downloads:**
 
-### 1. FIFA X16 Mobile — Complete Project Data
+[**OPEN FIFA X16 MOBILE DOWNLOADS — MAIN RELEASE PAGE**](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0)
 
-**Release:** `v1.0.0-data`  
-**Archive:** `com.x.demii.veex16.zip` — approximately 242.5 MiB
+### 1. FIFA X16 Mobile (AML) — Installable APK
 
-- [Download FIFA X16 Mobile project data](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0-data/com.x.demii.veex16.zip)
-- [View project data release and notes](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0-data)
-
-This archive contains the FIFA X16 Mobile project data files and supporting resources. **The OBB file is not included.** This is a project data package, not a standalone installation package.
-
-### 2. FIFA X16 Mobile (AML) — APK + 11 Compiled Mods
-
-**Release:** `v1.0.0`
-
-Both the installable Android application and the separate compiled mod-library archive are attached to the same release.
-
-**Installable APK:** `X16_Aml1.5.0.apk` — approximately 41.9 MB
+**File:** `X16_Aml1.5.0.apk` — approximately 41.9 MB
 
 [Download FIFA X16 Mobile (AML) APK](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/X16_Aml1.5.0.apk)
 
-**Compiled mods archive:** `x16demii_mods.zip` — approximately 3.75 MB
+### 2. 11 Compiled AML Mods
 
-[Download the 11 compiled AML mods](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/x16demii_mods.zip)
+**File:** `x16demii_mods.zip` — approximately 3.75 MB
 
-[View the APK and AML mods release](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0)
+[Download all 11 compiled AML mods](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/x16demii_mods.zip)
 
-The ZIP contains all 11 compiled ARM32 shared libraries (`.so` files) listed below. The APK is the installable FIFA X16 AML application; the ZIP is provided separately for the compiled mod libraries.
+The archive contains all 11 compiled ARM32 shared libraries (`.so` files), listed below.
+
+### 3. Complete FIFA X16 Project Data
+
+**File:** `com.x.demii.veex16.zip` — approximately 242.5 MiB
+
+[Download the complete FIFA X16 project data](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0-data/com.x.demii.veex16.zip)
+
+[View the project data release and notes](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0-data)
+
+**Important release-page note:** The APK and 11-mod archive are currently attached to the main `v1.0.0` release. The project-data ZIP is still attached to the separate `v1.0.0-data` release, so it has a direct download link above but is not yet physically listed in the main release's Assets section. GitHub's connected publishing tools available for this update can edit repository text, but cannot move or upload binary release assets. To make all three files appear in one Assets section, upload `com.x.demii.veex16.zip` to the main `v1.0.0` release manually; after that, the README can be changed to show all three under one release page.
 
 ## FIFA X16 Mobile features
 
@@ -86,13 +84,29 @@ The aim is to integrate these features into the existing FIFA 16 Mobile environm
 | X16 Srv | `libx16Srv.so` | Core / Services |
 | X16 Pro Mode | `libx16proMode.so` | Gameplay |
 
-## Compatibility and installation
+## Installation locations
 
-- The application is intended for the **FIFA 16 Mobile / FIFA X16** project.
+After extracting the project data ZIP, place the game folder here:
+
+```
+/storage/emulated/0/AndUnpr/data/com.x.demii.veex16
+```
+
+Place the extracted `mods` folder inside that game folder:
+
+```
+/storage/emulated/0/AndUnpr/data/com.x.demii.veex16/mods
+```
+
+Install the APK on your Android device. Follow the installation tutorial and ensure the folder names and locations are correct.
+
+## Compatibility and installation notes
+
+- Intended for the **FIFA 16 Mobile / FIFA X16** project.
 - The compiled mod archive contains ARM32 (ELF32 ARM) shared libraries.
+- The project data archive does **not** include the OBB file.
 - Check the release notes and mod requirements before installation.
 - Back up existing game, mod and configuration files before replacing them.
-- The project data archive does not include the OBB file.
 - Do not assume compatibility with other games, platforms, architectures, or AML builds.
 
 ## Special credit — Android Mod Loader
