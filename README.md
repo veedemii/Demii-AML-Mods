@@ -12,9 +12,9 @@ This repository brings together the FIFA X16 AML Android application, its 11 com
 
 ### 1. FIFA X16 Mobile (AML) — Installable APK
 
-**File:** `X16_Aml1.5.0.apk` — approximately 41.9 MB
+**File:** `X160zAml1.5.0_ServerFix.apk` — approximately 41.9 MB
 
-[Download FIFA X16 Mobile (AML) APK](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/X16_Aml1.5.0.apk)
+[Download FIFA X16 Mobile (AML) APK](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/X160zAml1.5.0_ServerFix.apk)
 
 ### 2. 11 Compiled AML Mods
 
@@ -28,11 +28,9 @@ The archive contains all 11 compiled ARM32 shared libraries (`.so` files), liste
 
 **File:** `com.x.demii.veex16.zip` — approximately 242.5 MiB
 
-[Download the complete FIFA X16 project data](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0-data/com.x.demii.veex16.zip)
+[Download the complete FIFA X16 project data](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/com.x.demii.veex16.zip)
 
-[View the project data release and notes](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0-data)
 
-**Important release-page note:** The APK and 11-mod archive are currently attached to the main `v1.0.0` release. The project-data ZIP is still attached to the separate `v1.0.0-data` release, so it has a direct download link above but is not yet physically listed in the main release's Assets section. GitHub's connected publishing tools available for this update can edit repository text, but cannot move or upload binary release assets. To make all three files appear in one Assets section, upload `com.x.demii.veex16.zip` to the main `v1.0.0` release manually; after that, the README can be changed to show all three under one release page.
 
 ## FIFA X16 Mobile features
 
