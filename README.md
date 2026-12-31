@@ -2,39 +2,43 @@
 
 A collection of compiled **Android Mod Loader (AML) mods and FIFA X16 Mobile project data**, published by Demii for the FIFA 16 Mobile / FIFA X16 project.
 
-This repository distributes compiled mod files, project data releases and user-facing documentation. Mod source code is not included in the compiled-mod archive.
+This repository provides the FIFA X16 AML Android application, its 11 compiled mod libraries, the complete project data package, and release documentation.
 
 ## Downloads
 
-Two separate downloads are available. They are intentionally published separately:
+The complete release is organised into two GitHub releases.
 
 ### 1. FIFA X16 Mobile — Complete Project Data
 
-**Release:** `v1.0.0-data`
-
+**Release:** `v1.0.0-data`  
 **Archive:** `com.x.demii.veex16.zip` — approximately 242.5 MiB
 
-[Download FIFA X16 Mobile project data](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0-data/com.x.demii.veex16.zip)
+- [Download FIFA X16 Mobile project data](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0-data/com.x.demii.veex16.zip)
+- [View project data release and notes](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0-data)
 
-[View project data release and notes](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0-data)
+This archive contains the FIFA X16 Mobile project data files and supporting resources. **The OBB file is not included.** This is a project data package, not a standalone installation package.
 
-This archive contains the FIFA X16 Mobile project data files and supporting resources. **The OBB file is not included. The compiled Demii AML mod libraries are also distributed separately** in the AML Mods release below. This is a project data package, not a standalone installation package.
-
-### 2. Demii AML Mods — Compiled Libraries
+### 2. FIFA X16 Mobile (AML) — APK + 11 Compiled Mods
 
 **Release:** `v1.0.0`
 
-**Archive:** `mods.zip` — approximately 3.75 MB
+Both the installable Android application and the separate compiled mod-library archive are attached to the same release.
 
-[Download the 11 compiled AML mods](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/mods.zip)
+**Installable APK:** `X16_Aml1.5.0.apk` — approximately 41.9 MB
 
-[View AML Mods release and notes](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0)
+[Download FIFA X16 Mobile (AML) APK](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/X16_Aml1.5.0.apk)
 
-The archive contains all 11 compiled ARM32 `.so` libraries listed below.
+**Compiled mods archive:** `x16demii_mods.zip` — approximately 3.75 MB
+
+[Download the 11 compiled AML mods](https://github.com/veedemii/Demii-AML-Mods/releases/download/v1.0.0/x16demii_mods.zip)
+
+[View the APK and AML mods release](https://github.com/veedemii/Demii-AML-Mods/releases/tag/v1.0.0)
+
+The ZIP contains all 11 compiled ARM32 shared libraries (`.so` files) listed below. The APK is the installable FIFA X16 AML application; the ZIP is provided separately for the compiled mod libraries.
 
 ## FIFA X16 Mobile features
 
-The project data release includes the FIFA X16 Mobile experience and its integrated modifications, including:
+The project data and AML release bring together the FIFA X16 Mobile experience and its integrated modifications, including:
 
 ### New game modes
 - Manager Career
@@ -84,9 +88,9 @@ The aim is to integrate these features into the existing FIFA 16 Mobile environm
 
 ## Compatibility and installation
 
-- The mods are intended for the **FIFA 16 Mobile / FIFA X16** project.
+- The application is intended for the **FIFA 16 Mobile / FIFA X16** project.
 - The compiled mod archive contains ARM32 (ELF32 ARM) shared libraries.
-- Check each mod's requirements and the relevant release notes before installation.
+- Check the release notes and mod requirements before installation.
 - Back up existing game, mod and configuration files before replacing them.
 - The project data archive does not include the OBB file.
 - Do not assume compatibility with other games, platforms, architectures, or AML builds.
